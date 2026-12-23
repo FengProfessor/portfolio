@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vo Ta Phong (@FengProfessor) — Business Analysis &amp; Product Engineering</title>
   <meta name="title" content="Vo Ta Phong (@FengProfessor) — Business Analysis &amp; Product Engineering">
-  <meta name="description" content="Vo Ta Phong (@FengProfessor) — VNU-UET Engineering Graduate in Hanoi. Bridging operational workflow analysis and hands-on product building to ship core modules in 1–3 weeks with 100% code handover.">
+  <meta name="description" content="Vo Ta Phong (@FengProfessor) — VNU-UET Engineer in Hanoi. Bridging workflow analysis and production software to ship core modules in 1–3 weeks with 100% code handover.">
   <meta name="author" content="Vo Ta Phong">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -15,11 +15,11 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Vo Ta Phong Portfolio">
   <meta property="og:title" content="Vo Ta Phong (@FengProfessor) — Business Analysis &amp; Product Engineering">
-  <meta property="og:description" content="Shipping your first core operational module into real production in 1–3 weeks, backed by 100% source-code and server handover.">
+  <meta property="og:description" content="Shipping your first core operational module into production in 1–3 weeks with 100% code &amp; server handover.">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vo Ta Phong (@FengProfessor) — Business Analysis &amp; Product Engineering">
-  <meta name="twitter:description" content="Bridging operational workflow analysis and hands-on product building — shipping core modules in 1–3 weeks.">
+  <meta name="twitter:description" content="Bridging operational workflow analysis and production software — first core module live in 1–3 weeks.">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root,
@@ -28,6 +28,7 @@
       --card-bg: #12161E;
       --card-hover: #171C26;
       --card-border: #222733;
+      --chip-bg: #181D27;
       --stage-bg: #080A0E;
       --text-main: #F3F5F8;
       --text-sub: #A2AAB8;
@@ -50,6 +51,7 @@
       --card-bg: #F6F7F9;
       --card-hover: #EFF1F5;
       --card-border: #E2E5EC;
+      --chip-bg: #ECEFF4;
       --stage-bg: #EBEEF3;
       --text-main: #0A0D12;
       --text-sub: #3F4756;
@@ -75,7 +77,7 @@
       color: var(--text-main);
       font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
       font-size: 15px;
-      line-height: 1.6;
+      line-height: 1.55;
       font-variant-numeric: tabular-nums;
       -webkit-font-smoothing: antialiased;
       transition: background-color 0.2s ease, color 0.2s ease;
@@ -85,7 +87,7 @@
       font-family: var(--font-headline);
       font-weight: var(--headline-weight);
       letter-spacing: var(--headline-tracking);
-      line-height: 1.2;
+      line-height: 1.18;
       color: var(--text-main);
     }
 
@@ -93,7 +95,7 @@
       background-color: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: var(--card-radius);
-      padding: 1rem 1.05rem;
+      padding: 0.78rem 0.95rem;
       transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
@@ -103,7 +105,7 @@
       color: var(--metric-color);
       font-weight: 800;
       letter-spacing: -0.03em;
-      line-height: 1.12;
+      line-height: 1.1;
     }
 
     .product-strip {
@@ -112,11 +114,22 @@
       border-radius: var(--card-radius);
     }
 
-    .media-tab-btn {
-      min-height: 38px;
-      padding: 0.35rem 0.78rem;
+    .proof-chip {
+      background-color: var(--chip-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
       border-radius: 6px;
-      font-size: 0.75rem;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .media-tab-btn {
+      min-height: 36px;
+      padding: 0.3rem 0.72rem;
+      border-radius: 6px;
+      font-size: 0.74rem;
       font-weight: 600;
       color: var(--text-sub);
       background-color: var(--win-bg);
@@ -124,7 +137,7 @@
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 0.38rem;
+      gap: 0.35rem;
       transition: all 0.15s ease;
     }
 
@@ -143,7 +156,7 @@
     .media-stage {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 9.4;
+      aspect-ratio: 16 / 9.2;
       background-color: var(--stage-bg);
       border: 1px solid var(--card-border);
       border-radius: 8px;
@@ -151,10 +164,10 @@
     }
 
     .media-ctrl-btn {
-      min-height: 36px;
-      padding: 0.3rem 0.72rem;
+      min-height: 34px;
+      padding: 0.26rem 0.68rem;
       border-radius: 6px;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 600;
       background-color: rgba(11, 13, 17, 0.86);
       color: #F3F5F8;
@@ -171,8 +184,8 @@
       color: #FDBA74;
       border: 1px solid rgba(249, 115, 22, 0.45);
       border-radius: 6px;
-      padding: 0.22rem 0.6rem;
-      font-size: 0.68rem;
+      padding: 0.2rem 0.55rem;
+      font-size: 0.67rem;
       font-weight: 700;
       backdrop-filter: blur(6px);
     }
@@ -181,13 +194,13 @@
       background-color: var(--btn-bg);
       color: var(--btn-text);
       border-radius: 7px;
-      min-height: 44px;
-      padding: 0.55rem 1.05rem;
-      font-size: 0.85rem;
+      min-height: 42px;
+      padding: 0.5rem 0.98rem;
+      font-size: 0.83rem;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.4rem;
       cursor: pointer;
     }
 
@@ -196,21 +209,21 @@
       color: var(--text-main);
       border: 1px solid var(--card-border);
       border-radius: 7px;
-      min-height: 44px;
-      padding: 0.55rem 1rem;
-      font-size: 0.85rem;
+      min-height: 42px;
+      padding: 0.5rem 0.92rem;
+      font-size: 0.83rem;
       font-weight: 600;
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
+      gap: 0.4rem;
       cursor: pointer;
       text-decoration: none;
     }
 
     .nav-pill {
-      min-height: 34px;
-      padding: 0.22rem 0.62rem;
-      font-size: 0.74rem;
+      min-height: 32px;
+      padding: 0.18rem 0.58rem;
+      font-size: 0.73rem;
       font-weight: 700;
       border-radius: 6px;
       border: 1px solid var(--card-border);
@@ -245,7 +258,7 @@
           <div id="lightbox-title" class="truncate text-sm font-bold text-white"></div>
           <div id="lightbox-caption" class="mt-0.5 truncate text-xs text-slate-400"></div>
         </div>
-        <button type="button" id="btn-close-lightbox" class="min-h-[38px] rounded-md border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-bold text-slate-200 hover:bg-slate-800">
+        <button type="button" id="btn-close-lightbox" class="min-h-[36px] rounded-md border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-bold text-slate-200 hover:bg-slate-800">
           Close (Esc)
         </button>
       </div>
@@ -253,192 +266,167 @@
     </div>
   </div>
 
-  <main id="portfolio-root" class="mx-auto max-w-4xl px-5 py-9 sm:px-10 sm:py-14"></main>
+  <main id="portfolio-root" class="mx-auto max-w-4xl px-5 py-7 sm:px-9 sm:py-10"></main>
 
   <script>
     var COPY_PACK = {
       en: {
         brandName: 'VO TA PHONG',
         role: {
-          'linear-dark': 'Business Analysis & Product Engineering',
-          'editorial-light': 'Operations Consulting & Product Systems'
+          'linear-dark': 'BA & Product Engineering',
+          'editorial-light': 'Operations & Product Systems'
         },
-        navLinks: ['What I Solve', 'How I Work', 'Live Systems', 'Contact'],
+        navLinks: ['Systems', 'Contact'],
         themeLabels: { dark: 'Dark', light: 'Light' },
         hero: {
           'linear-dark': {
-            eyebrow: 'VNU-UET Engineering Graduate · Hanoi, Vietnam',
-            h1: 'Shipping your first core operational module into real production in 1–3 weeks.',
-            intro: 'I am Vo Ta Phong. In most companies, the person who understands daily operations and the engineers writing software sit layers apart. I combine both roles into one accountable point of contact—solving your costliest manual bottleneck first, shipping progressively without multi-month handoffs, and handing over 100% of the source code to your own servers.'
+            eyebrow: 'VNU-UET Engineer · Hanoi, Vietnam',
+            h1: 'First core operational module in production in 1–3 weeks.',
+            intro: 'One builder bridging workflow analysis and production software, with 100% code and server handover.'
           },
           'editorial-light': {
-            eyebrow: 'Operations Analysis & Independent Product Building · Hanoi',
-            h1: 'Eliminating operational friction step by step, starting with working software in 1–3 weeks.',
-            intro: 'Hello, I am Vo Ta Phong, an engineering graduate from VNU University of Engineering and Technology in Hanoi. By combining workflow discovery, edge-case rule design, and full-stack product execution in one person, I help teams launch a reliable core module in 1–3 weeks while retaining 100% source-code and infrastructure ownership.'
+            eyebrow: 'Operations & Product Systems · Hanoi',
+            h1: 'Eliminating manual operational bottlenecks in 1–3 weeks.',
+            intro: 'Direct workflow discovery and full-stack execution by one accountable engineer, with 100% server handover.'
           }
         },
         metrics: [
-          { num: '15–25 hrs', label: 'Saved monthly', sub: 'Observed across 1,000+ active records; cuts month-end payroll close from 2 days to a single session.' },
-          { num: '1–3 wks', label: 'First core module', sub: 'Targets your single costliest bottleneck first, expanding iteratively instead of 2–3 month waits.' },
-          { num: '24/7 Auto', label: 'Transfer matching', sub: 'Near-instant dynamic QR payment verification paired with a safe manual-review exception queue.' },
-          { num: '100%', label: 'Code & DB handover', sub: 'Deployed on your company-owned servers with automated health monitoring and clean runbooks.' }
+          { num: '15–25 hrs', label: 'Saved monthly' },
+          { num: '1–3 wks', label: 'First live module' },
+          { num: '24/7', label: 'Dynamic VietQR' },
+          { num: '100%', label: 'Code handover' }
         ],
-        tableHeading: 'Operational Bottlenecks & Real-World Guardrails',
-        rows: [
-          { title: 'Scattered spreadsheets & shift-change errors', desc: 'Apply "flexible scheduling, locked payroll": staff adjust daily shifts freely while past-month payrolls stay locked and postponed sessions auto-preserve credits.', saved: '15–25 hrs/mo (at 1,000+ record scale)' },
-          { title: '3-layer handoff delays (BA → Design → Dev)', desc: 'One operator maps real edge cases, defines data guardrails, and ships the working module for desktop and mobile.', saved: '1–3 weeks for the first core module' },
-          { title: 'Manual slot holding & bank-statement checks', desc: '24/7 dynamic QR checkout unlocks access automatically while routing mistyped transfers into a clean manual exception queue.', saved: 'Saves 1–2 hrs/day of statement checks' },
-          { title: 'Client-list poaching & overlapping staff roles', desc: 'Enforce role-precedence rules for multi-hat staff and mask sensitive phone numbers (098***) in group chats.', saved: 'Protects customer lists & data privacy' },
-          { title: 'Leadership metrics polluted by trial noise', desc: 'Default-on "Real-User Truth" filtering strips guest/trial noise to measure genuine UTC+7 cohort completion.', saved: 'Clean decision-grade retention data' },
-          { title: 'Recurring assignments & manual reporting', desc: 'Automate scheduled distribution, early slip warnings, and standardized reports with two-pass consistency checks.', saved: 'Saves 2–4 hrs/week per group' }
-        ],
-        stepsHeading: 'How I Work & Ownership Guarantee',
-        steps: [
-          { n: '01', t: 'Isolate the single costliest bottleneck', d: 'Sit directly with frontline operators to map real workflows and lock down financial/scheduling edge cases.' },
-          { n: '02', t: 'Ship the first core module in 1–3 weeks', d: 'Deploy working software onto phones and desktops early so your team tests on real daily tasks before expanding.' },
-          { n: '03', t: '100% source code & server handover', d: 'Your company owns 100% of the repository, database, and runbooks on your own accounts, backed by automated health alerts.' }
-        ],
-        productsHeading: 'Two Commercial Systems in Daily Production',
-        mediaUi: { hideMedia: 'Hide product media', showMedia: 'Show screens & videos', pause: 'Pause', play: 'Play', expand: 'Expand', close: 'Close (Esc)' },
+        productsHeading: 'Commercial Systems in Daily Production',
+        mediaUi: { pause: 'Pause', play: 'Play', expand: 'Expand', close: 'Close (Esc)' },
         products: [
           {
             id: 'ktn',
-            name: 'KTN (Hoc Vien Khong Tu Nhi) · Shift Scheduling, QR Billing & Multi-Role Payroll System',
+            name: 'KTN · Hoc Vien Khong Tu Nhi',
             url: 'https://khongtunhi.com',
-            urlLabel: 'Open khongtunhi.com ↗',
-            privacyBadge: 'Private Commercial Repository',
-            desc: 'Operating in daily production for a 7+ year online academy (solving the same booking, credit-preservation, and multi-role payroll mechanics found in clinics and service chains): manages 1,000+ active learner records, enforces "flexible schedule, locked payroll" with postponed-session preservation, 3-role teacher payroll, 098*** phone masking against poaching, and 69 interactive bundles (1,780 exercises, 770/770 sentence-sliced audio clips).',
+            urlLabel: 'khongtunhi.com ↗',
+            privacyBadge: 'Private Commercial Repo · 7+ yrs active',
+            desc: 'Shift scheduling, dynamic VietQR billing, and multi-role payroll across 1,000+ active learner records.',
+            chips: ['1,000+ active records', '098*** phone masking', 'Locked 3-role payroll', '1,780 exercises · 770/770 audio'],
+            drawerLabel: '+ Guardrails & Architecture ▾',
+            drawerBullets: [
+              '"Flexible schedule, locked payroll": daily shift swaps stay open while closed months lock and postponed classes auto-preserve credits.',
+              'Role-precedence RBAC for multi-hat staff + 098*** group-chat phone masking against client poaching.',
+              '27 Cloudflare Worker ESM modules + 2 Durable Objects (~106 MB → ~11 MB bundle, chunks < 380 KiB) + 31 Supabase RLS migrations.'
+            ],
             media: [
-              { kind: 'image', tabLabel: 'Tab 1 · 1,000+ Records Ops Console', src: 'assets/ktn-admin-overview.png', badge: 'ANONYMIZED SAMPLE DATA', caption: 'Central operations console (anonymized sample data): unifies pending orders, class placement, shift tracking, and role-masked 098*** phone numbers.' },
-              { kind: 'image', tabLabel: 'Tab 2 · Dynamic VietQR & Exception Queue', src: 'assets/ktn-vietqr-payment.png', badge: 'SAMPLE DEMO VIETQR', caption: 'Generates enrollment-bound dynamic VietQR codes (anonymized sample) with automated webhook matching plus a manual approval queue for mistyped transfers.' },
-              { kind: 'video', tabLabel: 'Tab 3 · 10s Attendance & Classbook Video', src: 'assets/ktn-classbook-demo.mp4', poster: 'assets/ktn-admin-overview.png', badge: '10S LIVE CAPTURE', caption: '10-second live capture: tracks per-session attendance, preserves postponed lesson credits automatically, and syncs homework status.' }
+              { kind: 'image', tabLabel: '1 · Ops Console', src: 'assets/ktn-admin-overview.png', badge: 'ANONYMIZED SAMPLE', caption: 'Unified orders, shift placement, and role-masked 098*** customer phones.' },
+              { kind: 'image', tabLabel: '2 · Dynamic VietQR', src: 'assets/ktn-vietqr-payment.png', badge: 'SAMPLE VIETQR', caption: 'Auto-unlocks paid enrollments 24/7; routes mistyped transfers to manual review.' },
+              { kind: 'video', tabLabel: '3 · 10s Classbook', src: 'assets/ktn-classbook-demo.mp4', poster: 'assets/ktn-admin-overview.png', badge: '10S CAPTURE', caption: 'Per-session attendance with automatic credit preservation on postponed shifts.' }
             ]
           },
           {
             id: 'lingopro',
-            name: 'LingoPro · Contextual Reading & Cohort Retention Platform',
+            name: 'LingoPro',
             url: 'https://lingopro.online',
-            urlLabel: 'Open lingopro.online ↗',
-            privacyBadge: 'Private SaaS Repo · 81 TOEIC Exams · 63 Grammar Modules',
-            desc: 'Mobile-ready PWA paired with an internal browser lookup utility: provides sentence-matched contextual lookup across 9,000+ localized entries, FSRS v5 scheduling (~90% configured target retention, ~20–30% fewer redundant reviews in FSRS vs. SM-2 simulations), 81 full TOEIC exams (23,175 questions), 63 grammar modules, 597 decks, 229 speaking topics, and "Real-User Truth" cohort analytics saving instructors 2–4 hrs/week.',
+            urlLabel: 'lingopro.online ↗',
+            privacyBadge: 'Private SaaS Repo · AES-256 Vault',
+            desc: 'In-article contextual lookup, FSRS v5 spaced repetition, and noise-filtered cohort tracking PWA.',
+            chips: ['9,000+ localized entries', '81 TOEIC · 23,175 Qs', '63 grammar · 597 decks', 'Saves 2–4 hrs/wk'],
+            drawerLabel: '+ Guardrails & Architecture ▾',
+            drawerBullets: [
+              'Default-on "Real-User Truth" filter strips guest/trial traffic for clean UTC+7 cohort completion metrics.',
+              '229 bilingual speaking topics + FSRS v5 (~90% configured target retention; ~20–30% fewer redundant reviews vs. SM-2 simulations).',
+              'Next.js standalone + Supabase RLS + Upstash Redis BFF + 30-copy rolling AES-256 encrypted backups (SHA-256 verified).'
+            ],
             media: [
-              { kind: 'video', tabLabel: 'Tab 1 · In-Article Contextual Lookup Video', src: 'assets/lingopro-lookup-demo.mp4', poster: 'assets/lingopro-lookup-flow.png', badge: '1-CLICK LOOKUP', caption: 'Live screen capture: highlight any word inside an online article for sentence-matched meaning and one-click review scheduling.' },
-              { kind: 'video', tabLabel: 'Tab 2 · Cohort Assignment & Tracking Video', src: 'assets/lingopro-teacher-demo.mp4', poster: 'assets/lingopro-teacher-workflow.jpg', badge: 'COHORT ANALYTICS', caption: 'Cohort dashboard with guest-noise filtering, recurring deck assignments, and early slip alerts saving instructors 2–4 hours weekly.' },
-              { kind: 'image', tabLabel: 'Tab 3 · 4-Button FSRS Review Screen', src: 'assets/lingopro-practice-fsrs.png', badge: 'FSRS V5 SCHEDULER', caption: 'Distraction-free 4-grade FSRS v5 review room pacing intervals individually to prevent review backlog burnout.' }
+              { kind: 'video', tabLabel: '1 · Context Lookup', src: 'assets/lingopro-lookup-demo.mp4', poster: 'assets/lingopro-lookup-flow.png', badge: '1-CLICK LOOKUP', caption: 'Highlight any article word for sentence-matched meaning and 1-click scheduling.' },
+              { kind: 'video', tabLabel: '2 · Cohort Tracking', src: 'assets/lingopro-teacher-demo.mp4', poster: 'assets/lingopro-teacher-workflow.jpg', badge: 'REAL-USER FILTER', caption: 'Strips guest-trial noise and flags slipping learners early.' },
+              { kind: 'image', tabLabel: '3 · FSRS v5 Room', src: 'assets/lingopro-practice-fsrs.png', badge: 'FSRS V5', caption: '4-grade FSRS v5 scheduler pacing intervals to prevent review burnout.' }
             ]
           }
         ],
         cta: {
-          'linear-dark': {
-            heading: 'Have a manual workflow draining hours from your team every week?',
-            sub: 'Send a short note on what is slowing your operations down. I will scope the leanest core module to ship into production in 1–3 weeks with 100% source-code handover.',
-            primaryBtn: 'Copy Phone / Zalo (+84 949 317 036)',
-            secondaryBtn: 'Email to book a 30-min call'
-          },
-          'editorial-light': {
-            heading: 'Start with a straightforward 30-minute operations review.',
-            sub: 'Whether you want to replace fragile spreadsheets, protect customer data across staff roles, or hire an independent product builder, reach out directly.',
-            primaryBtn: 'Copy Phone / Zalo (+84 949 317 036)',
-            secondaryBtn: 'Email to book a 30-min call'
-          }
-        },
-        techSummaryLabel: 'Engineering & Security Governance Appendix (For CTOs & Hiring Leaders) ▾',
-        techSummaryText: 'TypeScript, React, Next.js, Cloudflare Workers & Durable Objects (27 domain modules, bundle reduced from ~106 MB to ~11 MB with all JS chunks < 380 KiB), Supabase PostgreSQL (31 migrations & least-privilege RLS), Upstash Redis BFF, 26 CI Vitest suites + 12 PGlite E2E suites, iOS Safari < 16.4 RegExp compatibility gate, and 30-copy rolling AES-256 encrypted backups with SHA-256 verification.'
+          heading: 'Need a manual workflow replaced in 1–3 weeks?',
+          primaryBtn: 'Zalo / Phone: +84 949 317 036',
+          secondaryBtn: 'Email taphong.work@gmail.com'
+        }
       },
       vi: {
         brandName: 'VÕ TÁ PHONG',
         role: {
-          'linear-dark': 'Phân tích nghiệp vụ & Xây dựng sản phẩm',
-          'editorial-light': 'Tư vấn quy trình & Phát triển công cụ vận hành'
+          'linear-dark': 'Phân tích & Xây dựng sản phẩm',
+          'editorial-light': 'Tư vấn quy trình & Hệ thống'
         },
-        navLinks: ['Bài toán', 'Cách làm việc', 'Sản phẩm', 'Liên hệ'],
+        navLinks: ['Hệ thống', 'Liên hệ'],
         themeLabels: { dark: 'Tối', light: 'Sáng' },
         hero: {
           'linear-dark': {
             eyebrow: 'Kỹ sư ĐH Công nghệ – ĐHQGHN · Hà Nội',
-            h1: 'Đưa phân hệ vận hành cốt lõi đầu tiên vào chạy thật trong 1–3 tuần.',
-            intro: 'Tôi là Võ Tá Phong. Tôi đảm nhận trọn hai vai thường bị chia cắt trong doanh nghiệp: trực tiếp ngồi gỡ nút thắt vận hành hằng ngày và tự tay xây dựng công cụ dùng ngay trên điện thoại lẫn máy tính. Doanh nghiệp giải quyết dứt điểm từng khâu tốn công nhất mà không chờ nhiều tháng bàn giao, nhận bàn giao 100% mã nguồn về máy chủ riêng.'
+            h1: 'Đưa phân hệ vận hành cốt lõi vào chạy thật sau 1–3 tuần.',
+            intro: 'Một đầu mối trực tiếp gỡ quy trình và dựng phần mềm chạy ngay, bàn giao 100% mã nguồn & máy chủ.'
           },
           'editorial-light': {
-            eyebrow: 'Tư vấn quy trình & Phát triển công cụ vận hành · Hà Nội',
-            h1: 'Gỡ nghẽn vận hành từ khâu tốn công nhất, có công cụ dùng thật sau 1–3 tuần.',
-            intro: 'Xin chào, tôi là Võ Tá Phong, kỹ sư tốt nghiệp Trường Đại học Công nghệ – ĐHQGHN. Nhiều tổ chức chậm lại vì người hiểu quy trình và đội ngũ lập trình ngồi ở hai đầu tách rời. Tôi kết nối liền mạch hai vai trò ấy thành một đầu mối chịu trách nhiệm duy nhất—bắt đầu từ một phân hệ cốt lõi chạy ổn định sau 1–3 tuần và bàn giao toàn bộ mã nguồn về hạ tầng riêng của doanh nghiệp.'
+            eyebrow: 'Tư vấn quy trình & Hệ thống vận hành · Hà Nội',
+            h1: 'Gỡ điểm nghẽn tốn công nhất, có công cụ chạy thật sau 1–3 tuần.',
+            intro: 'Khảo sát nghiệp vụ thực tế và lập trình trọn gói bởi một kỹ sư chịu trách nhiệm, bàn giao 100% hạ tầng.'
           }
         },
         metrics: [
-          { num: '15–25 giờ', label: 'Tiết kiệm mỗi tháng', sub: 'Ghi nhận thực tế ở đơn vị hơn 1.000 hồ sơ; chốt sổ cuối tháng từ 2 ngày còn một buổi.' },
-          { num: '1–3 tuần', label: 'Ra phân hệ cốt lõi', sub: 'Chạy thật ngay từ một điểm nghẽn tốn công nhất, mở rộng từng chặng không chờ 2–3 tháng.' },
-          { num: 'Tự động 24/7', label: 'Đối soát chuyển khoản', sub: 'Khớp mã QR gần như tức thời khi ngân hàng báo giao dịch, kèm hàng đợi duyệt tay dự phòng.' },
-          { num: '100%', label: 'Bàn giao mã nguồn', sub: 'Đặt trên máy chủ và tài khoản riêng của doanh nghiệp, kèm cảnh báo sức khỏe hệ thống tự động.' }
-        ],
-        tableHeading: 'Các bài toán vận hành & quy tắc khóa lỗi thực tế',
-        rows: [
-          { title: 'Bảng tính rời rạc & lệch công khi dời ca', desc: 'Áp dụng nguyên tắc "lỏng lịch, chặt công": nhân sự chủ động đổi ca trong ngày nhưng khóa cứng kỳ lương tháng cũ và tự bảo lưu số buổi khi hoãn.', saved: '15–25 giờ/tháng (quy mô >1.000 hồ sơ)' },
-          { title: 'Chờ đợi qua 3 tầng bàn giao', desc: 'Một đầu mối trực tiếp khảo sát việc thật, chốt quy tắc xử lý ngoại lệ và dựng thành phân hệ chạy ngay trên thiết bị hằng ngày.', saved: '1–3 tuần cho phân hệ đầu tiên' },
-          { title: 'Trực tin nhắn giữ chỗ & dò sao kê tay', desc: 'Khách tự giữ lịch trống và chuyển khoản qua mã QR động 24/7; giao dịch ghi sai nội dung tự tách riêng vào hàng đợi duyệt tay an toàn.', saved: 'Bớt 1–2 giờ dò sao kê/ngày' },
-          { title: 'Lo lộ danh sách khách khi nhân sự biến động', desc: 'Phân quyền ưu tiên khi nhân sự kiêm nhiệm nhiều vai, tự ẩn số điện thoại 098*** trong nhóm trao đổi để chống thất thoát tệp khách.', saved: 'Bảo vệ tệp khách & dữ liệu cá nhân' },
-          { title: 'Số liệu báo cáo bị nhiễu bởi lượt dùng thử', desc: 'Tách mặc định bộ lọc "chỉ người dùng thật" khỏi khách vãng lai, đo đúng tỷ lệ hoàn thành công việc theo múi giờ Việt Nam.', saved: 'Số liệu thật để ra quyết định' },
-          { title: 'Giao việc định kỳ & soạn báo cáo lặp lại', desc: 'Tự động phát nhiệm vụ theo lịch, cảnh báo sớm trường hợp sắp trễ hạn và chuẩn hóa mẫu báo cáo qua hai bước đối chiếu.', saved: 'Bớt 2–4 giờ rà soát/tuần mỗi nhóm' }
-        ],
-        stepsHeading: 'Cách tôi làm việc & cam kết bàn giao',
-        steps: [
-          { n: '01', t: 'Chọn đúng 1 điểm nghẽn đắt nhất', d: 'Ngồi trực tiếp với người làm việc hằng ngày để chốt quy tắc nghiệp vụ và các trường hợp ngoại lệ dễ gây sai tiền, lệch lịch.' },
-          { n: '02', t: 'Đưa phân hệ lõi chạy thật sau 1–3 tuần', d: 'Đưa bản chạy thật lên điện thoại và máy tính để đội ngũ dùng ngay trên công việc hằng ngày trước khi mở rộng phân hệ tiếp theo.' },
-          { n: '03', t: 'Bàn giao 100% mã nguồn & máy chủ riêng', d: 'Toàn bộ mã nguồn, cơ sở dữ liệu và tài liệu vận hành thuộc quyền sở hữu của doanh nghiệp, đi kèm kênh cảnh báo sức khỏe tự động.' }
+          { num: '15–25 giờ', label: 'Tiết kiệm / tháng' },
+          { num: '1–3 tuần', label: 'Ra phân hệ lõi' },
+          { num: '24/7', label: 'Đối soát VietQR' },
+          { num: '100%', label: 'Bàn giao mã nguồn' }
         ],
         productsHeading: 'Hai hệ thống thương mại đang vận hành thực tế',
-        mediaUi: { hideMedia: 'Thu gọn hình ảnh', showMedia: 'Xem giao diện & video', pause: 'Tạm dừng', play: 'Phát tiếp', expand: 'Phóng to', close: 'Đóng (Esc)' },
+        mediaUi: { pause: 'Dừng', play: 'Phát', expand: 'Phóng to', close: 'Đóng (Esc)' },
         products: [
           {
             id: 'ktn',
-            name: 'Học Viện Khổng Tử Nhí · Hệ thống điều hành lịch ca, thu phí QR & công lương đa vị trí',
+            name: 'KTN · Học Viện Khổng Tử Nhí',
             url: 'https://khongtunhi.com',
-            urlLabel: 'Mở khongtunhi.com ↗',
-            privacyBadge: 'Mã nguồn thương mại lưu trữ riêng tư',
-            desc: 'Vận hành thực tế cho đơn vị đào tạo trực tuyến hơn 7 năm (cùng cấu trúc bài toán đặt lịch, giữ suất và tính công của chuỗi phòng khám, trung tâm dịch vụ): quản lý hơn 1.000 hồ sơ học viên, áp dụng quy tắc "lỏng lịch, chặt công" bảo lưu buổi hoãn, tính lương 3 vị trí giảng dạy, ẩn số điện thoại 098*** chống kéo khách và phục vụ 69 gói học liệu (1.780 bài tập tương tác, 770/770 câu cắt âm thanh tự động).',
+            urlLabel: 'khongtunhi.com ↗',
+            privacyBadge: 'Kho mã thương mại riêng tư · >7 năm hoạt động',
+            desc: 'Điều hành lịch ca, đối soát học phí VietQR và tính công 3 vị trí cho hơn 1.000 hồ sơ học viên.',
+            chips: ['>1.000 hồ sơ thật', 'Ẩn SĐT 098***', 'Khóa lương 3 vị trí', '1.780 bài · 770/770 âm thanh'],
+            drawerLabel: '+ Quy tắc khóa lỗi & Kiến trúc ▾',
+            drawerBullets: [
+              '"Lỏng lịch, chặt công": linh hoạt đổi ca hằng ngày nhưng khóa cứng kỳ lương tháng cũ và tự bảo lưu buổi hoãn.',
+              'Phân quyền ưu tiên khi nhân sự kiêm nhiệm nhiều vai + ẩn số điện thoại 098*** chống lộ tệp khách.',
+              '27 mô-đun Cloudflare Workers + 2 Durable Objects (gói tải ~106 MB → ~11 MB, JS < 380 KiB) + 31 bản nâng cấp Supabase RLS.'
+            ],
             media: [
-              { kind: 'image', tabLabel: 'Tab 1 · Ảnh Bảng điều hành >1.000 hồ sơ', src: 'assets/ktn-admin-overview.png', badge: 'DỮ LIỆU MẪU ĐÃ ẨN DANH', caption: 'Bảng điều hành trung tâm (dữ liệu mẫu đã ẩn danh): gom đơn chờ duyệt, học viên chờ xếp lớp, lịch ca dạy và ẩn số điện thoại khách 098*** theo phân quyền.' },
-              { kind: 'image', tabLabel: 'Tab 2 · Ảnh Thu phí VietQR & đối soát', src: 'assets/ktn-vietqr-payment.png', badge: 'MÃ VIETQR MẪU MINH HỌA', caption: 'Tạo đơn và mã VietQR động gắn theo hồ sơ (dữ liệu mẫu đã ẩn danh), tự mở quyền học khi khớp chuyển khoản và tách riêng hàng đợi duyệt tay nếu khách ghi sai nội dung.' },
-              { kind: 'video', tabLabel: 'Tab 3 · Video 10s Sổ điểm danh & lịch lớp', src: 'assets/ktn-classbook-demo.mp4', poster: 'assets/ktn-admin-overview.png', badge: 'QUAY MÀN HÌNH 10 GIÂY', caption: 'Video 10 giây thao tác thực tế: theo dõi chuyên cần từng buổi, bảo lưu tự động khi có ca hoãn và đồng bộ tiến độ bài tập mà không cần sửa tay bảng tính.' }
+              { kind: 'image', tabLabel: '1 · Bảng điều hành', src: 'assets/ktn-admin-overview.png', badge: 'DỮ LIỆU MẪU ẨN DANH', caption: 'Gom đơn chờ duyệt, xếp lớp, lịch ca và ẩn số điện thoại khách 098***.' },
+              { kind: 'image', tabLabel: '2 · Thu phí VietQR', src: 'assets/ktn-vietqr-payment.png', badge: 'VIETQR MẪU', caption: 'Tự mở lớp 24/7 khi khớp mã QR; tách giao dịch sai cú pháp vào hàng đợi duyệt tay.' },
+              { kind: 'video', tabLabel: '3 · Video 10s Sổ lớp', src: 'assets/ktn-classbook-demo.mp4', poster: 'assets/ktn-admin-overview.png', badge: 'QUAY THỰC TẾ 10S', caption: 'Điểm danh từng buổi và tự bảo lưu quyền lợi khi có ca học tạm hoãn.' }
             ]
           },
           {
             id: 'lingopro',
-            name: 'LingoPro · Nền tảng đọc hiểu theo ngữ cảnh & quản trị tiến độ nhóm học tập',
+            name: 'LingoPro',
             url: 'https://lingopro.online',
-            urlLabel: 'Mở lingopro.online ↗',
-            privacyBadge: 'Mã nguồn lưu trữ riêng tư · 81 đề TOEIC · 63 chủ điểm ngữ pháp',
-            desc: 'Ứng dụng web cài trực tiếp lên màn hình di động (PWA) đi kèm tiện ích trình duyệt nội bộ: tra nghĩa đúng ngữ cảnh câu đọc trên hơn 9.000 mục từ Việt hóa, tích hợp bộ lập lịch FSRS v5 (cấu hình mục tiêu ghi nhớ ~90%, giảm ~20–30% lượt ôn lặp theo mô phỏng so với SM-2), 81 đề TOEIC (23.175 câu), 63 chủ điểm ngữ pháp, 597 bộ từ, 229 chủ đề luyện nói và bộ lọc "chỉ học viên thật" giúp người phụ trách lớp tiết kiệm 2–4 giờ rà soát mỗi tuần.',
+            urlLabel: 'lingopro.online ↗',
+            privacyBadge: 'Kho SaaS riêng tư · Kho sao lưu AES-256',
+            desc: 'Tra từ đúng ngữ cảnh bài báo, lịch ôn tập FSRS v5 và bảng theo dõi tiến độ nhóm lọc nhiễu.',
+            chips: ['9.000+ mục từ Việt hóa', '81 đề TOEIC · 23.175 câu', '63 ngữ pháp · 597 bộ từ', 'Tiết kiệm 2–4 giờ/tuần'],
+            drawerLabel: '+ Quy tắc khóa lỗi & Kiến trúc ▾',
+            drawerBullets: [
+              'Bộ lọc "chỉ học viên thật" mặc định loại bỏ khách dùng thử ảo để đo đúng tỷ lệ hoàn thành theo múi giờ UTC+7.',
+              '229 chủ đề luyện nói + thuật toán FSRS v5 (mục tiêu nhớ ~90%, giảm ~20–30% lượt ôn thừa so với mô phỏng SM-2).',
+              'Next.js standalone + Supabase RLS + Upstash Redis BFF + sao lưu mã hóa AES-256 cuộn 30 bản (kiểm toàn vẹn SHA-256).'
+            ],
             media: [
-              { kind: 'video', tabLabel: 'Tab 1 · Video Tra từ đúng ngữ cảnh báo', src: 'assets/lingopro-lookup-demo.mp4', poster: 'assets/lingopro-lookup-flow.png', badge: 'TRA TỪ 1 CHẠM', caption: 'Quay màn hình thực tế: bôi đen từ ngay trên bài báo đang đọc để xem nghĩa khớp ngữ cảnh câu và đưa vào lịch ôn chỉ với 1 chạm.' },
-              { kind: 'video', tabLabel: 'Tab 2 · Video Quản lý lớp & giao bài', src: 'assets/lingopro-teacher-demo.mp4', poster: 'assets/lingopro-teacher-workflow.jpg', badge: 'THEO DÕI NHÓM HỌC', caption: 'Bảng theo dõi nhóm học tập có bộ lọc loại bỏ lượt dùng thử ảo, tự phát bài ôn định kỳ và báo sớm học viên tụt tiến độ.' },
-              { kind: 'image', tabLabel: 'Tab 3 · Ảnh Màn hình ôn tập 4 nút', src: 'assets/lingopro-practice-fsrs.png', badge: 'NHỊP ÔN FSRS V5', caption: 'Giao diện ôn tập tối giản với 4 nút phản xạ trí nhớ (FSRS v5), tự giãn lịch cho từ đã vững để người học không bị dồn ứ bài cũ.' }
+              { kind: 'video', tabLabel: '1 · Tra từ ngữ cảnh', src: 'assets/lingopro-lookup-demo.mp4', poster: 'assets/lingopro-lookup-flow.png', badge: 'TRA 1 CHẠM', caption: 'Bôi đen từ ngay trên bài báo để xem nghĩa khớp câu và lưu lịch ôn 1 chạm.' },
+              { kind: 'video', tabLabel: '2 · Quản lý nhóm học', src: 'assets/lingopro-teacher-demo.mp4', poster: 'assets/lingopro-teacher-workflow.jpg', badge: 'LỌC HỌC VIÊN THẬT', caption: 'Loại bỏ lượt dùng thử ảo và cảnh báo sớm thành viên tụt tiến độ.' },
+              { kind: 'image', tabLabel: '3 · Phòng ôn FSRS v5', src: 'assets/lingopro-practice-fsrs.png', badge: 'FSRS V5', caption: 'Phòng ôn 4 mức phản xạ trí nhớ, tự giãn nhịp ôn tránh dồn ứ bài cũ.' }
             ]
           }
         ],
         cta: {
-          'linear-dark': {
-            heading: 'Có một khâu vận hành đang ngốn quá nhiều giờ làm tay mỗi tuần?',
-            sub: 'Gửi tôi vài dòng mô tả khâu đang vướng qua Zalo hoặc email. Tôi sẽ đề xuất phạm vi 1 phân hệ cốt lõi gọn nhất để chạy thật trong 1–3 tuần và bàn giao trọn vẹn về máy chủ của anh chị.',
-            primaryBtn: 'Nhắn Zalo trao đổi bài toán (0949 317 036)',
-            secondaryBtn: 'Gửi email hẹn lịch 30 phút'
-          },
-          'editorial-light': {
-            heading: 'Bắt đầu từ một cuộc rà soát quy trình rõ ràng trong 30 phút.',
-            sub: 'Dù anh chị cần gỡ một nút thắt đối soát công lương, chống thất thoát dữ liệu khách hàng hay tìm một kỹ sư xây dựng sản phẩm độc lập, tôi luôn sẵn sàng lắng nghe thẳng vào bài toán thực tế.',
-            primaryBtn: 'Nhắn Zalo trao đổi bài toán (0949 317 036)',
-            secondaryBtn: 'Gửi email hẹn lịch 30 phút'
-          }
-        },
-        techSummaryLabel: 'Phụ lục nền tảng kỹ thuật & bảo mật vận hành (dành cho CTO / Tuyển dụng) ▾',
-        techSummaryText: 'TypeScript, React, Next.js, Cloudflare Workers & Durable Objects (27 mô-đun nghiệp vụ, tối ưu gói tải từ ~106 MB xuống ~11 MB, mọi gói JS < 380 KiB), Supabase PostgreSQL (31 bản nâng cấp schema & khóa quyền RLS đặc quyền tối thiểu), Upstash Redis BFF, bộ kiểm thử 26 Vitest CI + 12 PGlite E2E, chốt chặn tương thích iOS Safari < 16.4, và quy trình sao lưu mã hóa AES-256 kiểm tra toàn vẹn SHA-256 lưu cuộn 30 bản.'
+          heading: 'Cần gỡ một khâu vận hành thủ công trong 1–3 tuần?',
+          primaryBtn: 'Zalo / ĐT: 0949 317 036',
+          secondaryBtn: 'Email taphong.work@gmail.com'
+        }
       }
     };
 
     var uiState = {
       style: 'linear-dark',
       lang: 'en',
-      showProjectMedia: true,
       activeTab: { ktn: 0, lingopro: 0 },
       videoPaused: { ktn: false, lingopro: false }
     };
@@ -449,7 +437,7 @@
       if (!box || !msg) return;
       msg.textContent = text;
       box.classList.remove('hidden');
-      setTimeout(function () { box.classList.add('hidden'); }, 2800);
+      setTimeout(function () { box.classList.add('hidden'); }, 2600);
     }
 
     function copyClip(str, label) {
@@ -542,7 +530,6 @@
 
       var pack = COPY_PACK[uiState.lang];
       var heroData = pack.hero[uiState.style];
-      var ctaData = pack.cta[uiState.style];
       var roleText = pack.role[uiState.style];
 
       var metricsHtml = '';
@@ -550,31 +537,8 @@
         var m = pack.metrics[i];
         metricsHtml +=
           '<div class="metric-tile">' +
-            '<div class="metric-number whitespace-nowrap text-xl sm:text-[1.4rem]">' + m.num + '</div>' +
-            '<div class="mt-1.5 text-xs font-bold" style="color: var(--text-main);">' + m.label + '</div>' +
-            '<p class="mt-1 text-[11px] leading-snug" style="color: var(--text-dim);">' + m.sub + '</p>' +
-          '</div>';
-      }
-
-      var rowsHtml = '';
-      for (var j = 0; j < pack.rows.length; j++) {
-        var r = pack.rows[j];
-        rowsHtml +=
-          '<div class="grid grid-cols-1 gap-1.5 py-3.5 sm:grid-cols-12 sm:items-baseline sm:gap-4">' +
-            '<div class="text-sm font-bold sm:col-span-4" style="color: var(--text-main);">' + r.title + '</div>' +
-            '<div class="text-xs leading-relaxed sm:col-span-5" style="color: var(--text-sub);">' + r.desc + '</div>' +
-            '<div class="text-xs font-bold sm:col-span-3 sm:text-right" style="color: var(--metric-color);">' + r.saved + '</div>' +
-          '</div>';
-      }
-
-      var stepsHtml = '';
-      for (var s = 0; s < pack.steps.length; s++) {
-        var st = pack.steps[s];
-        stepsHtml +=
-          '<div class="metric-tile">' +
-            '<div class="text-xs font-extrabold" style="color: var(--metric-color);">' + st.n + '</div>' +
-            '<div class="mt-1 text-sm font-bold" style="color: var(--text-main);">' + st.t + '</div>' +
-            '<p class="mt-1 text-xs leading-relaxed" style="color: var(--text-sub);">' + st.d + '</p>' +
+            '<div class="metric-number whitespace-nowrap text-xl sm:text-2xl">' + m.num + '</div>' +
+            '<div class="mt-1 text-xs font-semibold" style="color: var(--text-sub);">' + m.label + '</div>' +
           '</div>';
       }
 
@@ -583,6 +547,11 @@
         var pr = pack.products[p];
         var activeIdx = uiState.activeTab[pr.id] || 0;
         var currentMedia = pr.media[activeIdx] || pr.media[0];
+
+        var chipsHtml = '';
+        for (var c = 0; c < pr.chips.length; c++) {
+          chipsHtml += '<span class="proof-chip">' + pr.chips[c] + '</span>';
+        }
 
         var tabsHtml = '';
         for (var t = 0; t < pr.media.length; t++) {
@@ -593,42 +562,48 @@
             '</button>';
         }
 
-        var mediaBlockHtml = uiState.showProjectMedia
-          ? '<div class="mt-4 border-t pt-3.5" style="border-color: var(--card-border);">' +
-              '<div class="mb-2.5 flex flex-wrap items-center gap-2" role="tablist">' + tabsHtml + '</div>' +
-              '<div class="media-stage">' + buildStageMediaHtml(pr, currentMedia, false) + '</div>' +
-              '<p class="mt-2 text-xs leading-relaxed" style="color: var(--text-dim);">' + currentMedia.caption + '</p>' +
-            '</div>'
-          : '';
+        var bulletsHtml = '';
+        for (var b = 0; b < pr.drawerBullets.length; b++) {
+          bulletsHtml += '<li class="leading-relaxed">• ' + pr.drawerBullets[b] + '</li>';
+        }
 
         prodsHtml +=
           '<article class="product-strip p-4 sm:p-5">' +
-            '<div class="flex flex-wrap items-start justify-between gap-2">' +
-              '<div class="min-w-0">' +
-                '<div class="flex flex-wrap items-center gap-2">' +
-                  '<span class="h-2 w-2 shrink-0 rounded-full" style="background-color: var(--live-dot);"></span>' +
-                  '<h3 class="text-sm font-bold sm:text-base" style="color: var(--text-main);">' + pr.name + '</h3>' +
-                '</div>' +
-                '<div class="mt-1 text-[11px] font-medium" style="color: var(--text-dim);">' + pr.privacyBadge + '</div>' +
+            '<div class="flex flex-wrap items-baseline justify-between gap-2">' +
+              '<div class="flex flex-wrap items-center gap-2">' +
+                '<span class="h-2 w-2 shrink-0 rounded-full" style="background-color: var(--live-dot);"></span>' +
+                '<h3 class="text-base font-bold" style="color: var(--text-main);">' + pr.name + '</h3>' +
+                '<span class="text-[11px] font-medium" style="color: var(--text-dim);">· ' + pr.privacyBadge + '</span>' +
               '</div>' +
-              '<a href="' + pr.url + '" target="_blank" rel="noopener noreferrer" class="text-xs font-bold hover:underline" style="color: var(--text-main);">' + pr.urlLabel + '</a>' +
+              '<a href="' + pr.url + '" target="_blank" rel="noopener noreferrer" class="text-xs font-bold hover:underline" style="color: var(--metric-color);">' + pr.urlLabel + '</a>' +
             '</div>' +
-            '<p class="mt-2 text-xs leading-relaxed sm:text-[13px]" style="color: var(--text-sub);">' + pr.desc + '</p>' +
-            mediaBlockHtml +
+            '<p class="mt-1.5 text-xs sm:text-[13px]" style="color: var(--text-sub);">' + pr.desc + '</p>' +
+            '<div class="mt-2.5 flex flex-wrap gap-1.5">' + chipsHtml + '</div>' +
+            '<div class="mt-3.5">' +
+              '<div class="mb-2 flex flex-wrap items-center gap-1.5" role="tablist">' + tabsHtml + '</div>' +
+              '<div class="media-stage">' + buildStageMediaHtml(pr, currentMedia, false) + '</div>' +
+              '<div class="mt-2 flex flex-wrap items-baseline justify-between gap-2">' +
+                '<p class="text-xs" style="color: var(--text-dim);">' + currentMedia.caption + '</p>' +
+                '<details class="clean-fold text-xs">' +
+                  '<summary class="font-semibold hover:underline" style="color: var(--text-sub);">' + pr.drawerLabel + '</summary>' +
+                  '<ul class="mt-2 space-y-1.5 rounded-lg border p-3 text-xs" style="border-color: var(--card-border); background-color: var(--win-bg); color: var(--text-sub);">' +
+                    bulletsHtml +
+                  '</ul>' +
+                '</details>' +
+              '</div>' +
+            '</div>' +
           '</article>';
       }
 
       root.innerHTML =
-        '<header class="mb-10 flex flex-wrap items-center justify-between gap-4 border-b pb-4" style="border-color: var(--card-border);">' +
+        '<header class="mb-7 flex flex-wrap items-center justify-between gap-3 border-b pb-3.5" style="border-color: var(--card-border);">' +
           '<div class="text-xs font-extrabold tracking-wide" style="color: var(--text-main);">' +
             pack.brandName + ' <span class="font-normal" style="color: var(--text-dim);">· ' + roleText + '</span>' +
           '</div>' +
-          '<div class="flex flex-wrap items-center gap-3.5 text-xs font-medium" style="color: var(--text-sub);">' +
-            '<a href="#sec-optimize" class="hover:underline">' + pack.navLinks[0] + '</a>' +
-            '<a href="#sec-steps" class="hover:underline">' + pack.navLinks[1] + '</a>' +
-            '<a href="#sec-live-proof" class="hover:underline">' + pack.navLinks[2] + '</a>' +
-            '<a href="#sec-contact" class="hover:underline">' + pack.navLinks[3] + '</a>' +
-            '<div class="flex items-center gap-1 pl-1" role="group" aria-label="Theme">' +
+          '<div class="flex flex-wrap items-center gap-3 text-xs font-medium" style="color: var(--text-sub);">' +
+            '<a href="#sec-live-proof" class="hover:underline">' + pack.navLinks[0] + '</a>' +
+            '<a href="#sec-contact" class="hover:underline">' + pack.navLinks[1] + '</a>' +
+            '<div class="flex items-center gap-1" role="group" aria-label="Theme">' +
               '<button type="button" id="btn-theme-dark" class="nav-pill' + (uiState.style === 'linear-dark' ? ' active' : '') + '">' + pack.themeLabels.dark + '</button>' +
               '<button type="button" id="btn-theme-light" class="nav-pill' + (uiState.style === 'editorial-light' ? ' active' : '') + '">' + pack.themeLabels.light + '</button>' +
             '</div>' +
@@ -639,46 +614,26 @@
           '</div>' +
         '</header>' +
 
-        '<section class="mb-10">' +
-          '<div class="mb-2.5 text-xs font-bold uppercase tracking-wider" style="color: var(--metric-color);">' + heroData.eyebrow + '</div>' +
-          '<h1 class="web-headline max-w-2xl text-2xl sm:text-[2.25rem]">' + heroData.h1 + '</h1>' +
-          '<p class="mt-4 max-w-2xl text-sm leading-relaxed sm:text-[15.5px]" style="color: var(--text-sub);">' + heroData.intro + '</p>' +
+        '<section class="mb-6">' +
+          '<div class="mb-1.5 text-[11px] font-bold uppercase tracking-wider" style="color: var(--metric-color);">' + heroData.eyebrow + '</div>' +
+          '<h1 class="web-headline max-w-2xl text-2xl sm:text-[2.1rem]">' + heroData.h1 + '</h1>' +
+          '<p class="mt-2.5 max-w-xl text-sm" style="color: var(--text-sub);">' + heroData.intro + '</p>' +
         '</section>' +
 
-        '<section class="mb-11 grid grid-cols-2 gap-3.5 sm:grid-cols-4">' + metricsHtml + '</section>' +
+        '<section class="mb-8 grid grid-cols-2 gap-2.5 sm:grid-cols-4">' + metricsHtml + '</section>' +
 
-        '<section id="sec-optimize" class="mb-11">' +
-          '<h2 class="mb-3 text-xs font-bold uppercase tracking-wider" style="color: var(--text-dim);">' + pack.tableHeading + '</h2>' +
-          '<div class="divide-y border-y" style="border-color: var(--card-border);">' + rowsHtml + '</div>' +
-        '</section>' +
-
-        '<section id="sec-steps" class="mb-11">' +
-          '<h2 class="mb-3 text-xs font-bold uppercase tracking-wider" style="color: var(--text-dim);">' + pack.stepsHeading + '</h2>' +
-          '<div class="grid grid-cols-1 gap-3.5 sm:grid-cols-3">' + stepsHtml + '</div>' +
-        '</section>' +
-
-        '<section id="sec-live-proof" class="mb-11">' +
-          '<div class="mb-3 flex flex-wrap items-center justify-between gap-2">' +
-            '<h2 class="text-xs font-bold uppercase tracking-wider" style="color: var(--text-dim);">' + pack.productsHeading + '</h2>' +
-            '<button type="button" id="toggle-project-media" class="min-h-[38px] text-xs font-medium underline" style="color: var(--text-dim);">' +
-              (uiState.showProjectMedia ? pack.mediaUi.hideMedia : pack.mediaUi.showMedia) +
-            '</button>' +
-          '</div>' +
+        '<section id="sec-live-proof" class="mb-9">' +
+          '<h2 class="mb-3 text-[11px] font-bold uppercase tracking-wider" style="color: var(--text-dim);">' + pack.productsHeading + '</h2>' +
           '<div class="space-y-4">' + prodsHtml + '</div>' +
         '</section>' +
 
-        '<footer id="sec-contact" class="border-t pt-8" style="border-color: var(--card-border);">' +
-          '<h2 class="web-headline text-lg sm:text-xl">' + ctaData.heading + '</h2>' +
-          '<p class="mt-1.5 max-w-xl text-xs leading-relaxed sm:text-sm" style="color: var(--text-sub);">' + ctaData.sub + '</p>' +
-          '<div class="mt-4 flex flex-wrap items-center gap-3">' +
-            '<button type="button" id="btn-zalo-copy" class="action-btn"><span>' + ctaData.primaryBtn + '</span></button>' +
-            '<a href="mailto:taphong.work@gmail.com" class="ghost-btn"><span>' + ctaData.secondaryBtn + '</span></a>' +
-            '<a href="https://github.com/FengProfessor" target="_blank" rel="noopener noreferrer" class="ghost-btn"><span>GitHub @FengProfessor ↗</span></a>' +
+        '<footer id="sec-contact" class="flex flex-wrap items-center justify-between gap-3 border-t pt-6" style="border-color: var(--card-border);">' +
+          '<h2 class="web-headline text-base sm:text-lg">' + pack.cta.heading + '</h2>' +
+          '<div class="flex flex-wrap items-center gap-2.5">' +
+            '<button type="button" id="btn-zalo-copy" class="action-btn"><span>' + pack.cta.primaryBtn + '</span></button>' +
+            '<a href="mailto:taphong.work@gmail.com" class="ghost-btn"><span>' + pack.cta.secondaryBtn + '</span></a>' +
+            '<a href="https://github.com/FengProfessor" target="_blank" rel="noopener noreferrer" class="ghost-btn"><span>GitHub ↗</span></a>' +
           '</div>' +
-          '<details class="clean-fold mt-6 text-xs" style="color: var(--text-dim);">' +
-            '<summary class="min-h-[38px] py-2 font-semibold hover:underline">' + pack.techSummaryLabel + '</summary>' +
-            '<p class="mt-1 max-w-2xl text-xs leading-relaxed" style="color: var(--text-sub);">' + pack.techSummaryText + '</p>' +
-          '</details>' +
         '</footer>';
 
       var tDark = document.getElementById('btn-theme-dark');
@@ -690,9 +645,6 @@
       var lVi = document.getElementById('btn-lang-vi');
       if (lEn) lEn.addEventListener('click', function () { uiState.lang = 'en'; renderApp(); });
       if (lVi) lVi.addEventListener('click', function () { uiState.lang = 'vi'; renderApp(); });
-
-      var mBtn = document.getElementById('toggle-project-media');
-      if (mBtn) mBtn.addEventListener('click', function () { uiState.showProjectMedia = !uiState.showProjectMedia; renderApp(); });
 
       var tabBtns = root.querySelectorAll('[data-prod-tab]');
       for (var tb = 0; tb < tabBtns.length; tb++) {
