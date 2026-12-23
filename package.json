@@ -1,0 +1,13 @@
+{
+  "name": "phong-ta-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio cá nhân của Tạ Phong — AI Product Engineer & Fullstack AI Builder",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "verify": "node verify.mjs"
+  },
+  "author": "Tạ Phong <taphong2002@gmail.com>",
+  "license": "MIT"
+}

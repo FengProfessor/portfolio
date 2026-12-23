@@ -1,0 +1,25 @@
+{
+  "name": "Tạ Phong — AI Product Engineer",
+  "short_name": "Tạ Phong",
+  "description": "Portfolio kỹ thuật của Tạ Phong — AI Product Engineer & EdTech Systems Builder (LingoPro, Trúc Thư).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090a0c",
+  "theme_color": "#090a0c",
+  "categories": [
+    "education",
+    "productivity",
+    "portfolio"
+  ],
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

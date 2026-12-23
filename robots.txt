@@ -1,0 +1,8 @@
+# Robots.txt for Tạ Phong Portfolio
+# Standards: Google Search Central / Bingbot / Applebot
+
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://taphong2002.github.io/portfolio/sitemap.xml

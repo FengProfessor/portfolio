@@ -1,0 +1,16 @@
+﻿node_modules/
+.DS_Store
+js/
+css/
+verify.mjs
+server.mjs
+sitemap.xml
+phuong-an-*.html
+assets/tructhu-*
+assets/ktn-exercises-demo.mp4
+assets/lingopro-demo-poster.jpg
+assets/lingopro-fsrs-progression.jpg
+assets/lingopro-journey.png
+assets/lingopro-library.png
+assets/lingopro-mobile-welcome.png
+assets/lingopro-welcome-flow.png
